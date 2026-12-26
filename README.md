@@ -101,4 +101,3 @@ AI 기반 개인 맞춤형 패션 쇼핑 추천 웹 서비스
 - Web Application Development
 - Database Management
 - AI Application Development
-- IT Infrastructure & Information Systems
